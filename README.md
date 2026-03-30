@@ -41,8 +41,8 @@
 
 ## 🚀 Run in Colab
 
-- [EDA Notebook](https://colab.research.google.com/drive/1NtxazEaJbC-KfJV5YVfxUDZI3u5ouuGp?usp=sharing)
-- [Modeling Notebook](https://colab.research.google.com/drive/1osr5Wpcb7yzx4sWzYsHRFS13on_notTy?usp=sharing)
+- [EDA Notebook](https://colab.research.google.com/drive/1qGlb62W54r-9iT3dVaGX7fpxeJ423k_G)
+- [Modeling Notebook](https://colab.research.google.com/drive/1fvoH1MhVMPoETxph6urqLhZYNP7YPLdh)
 
 <br />
 
@@ -78,7 +78,7 @@
 
 - 목표(Target): is_late (배송 지연 여부, 0/1)
 - 문제 유형: Binary Classification
-- 목적: 주문 생성 시점에 배송 지연 위험을 사전에 탐지하여 운영 의사결정에 활용
+- 목적: 주문 생성 시점에 배송 지연 위험을 사전에 탐지하여 운영 의사결정에 활용한다.
 
 <br />
 
@@ -96,5 +96,7 @@
 
 ## 👥 Team
 
-- 홍길동 (@username1)
-- 김철수 (@username2)
+- 배성훈(shipstar2001)
+- 김현수(@hyeonsoo1103)
+- 백수진(@baeksujin0213)
+- 지가은(gaeunji)
