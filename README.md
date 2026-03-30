@@ -99,4 +99,4 @@
 - 배성훈(shipstar2001)
 - 김현수(@hyeonsoo1103)
 - 백수진(@baeksujin0213)
-- 지가은(gaeunji)
+- 지가은(@gaeunji)
